@@ -97,7 +97,6 @@ let recordMove = (choice) => {
 };
 
 // ==== LISTNERS ====
-
 choice.forEach(c => {
     c.addEventListener("click", ()=> recordMove(c));
 });
