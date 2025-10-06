@@ -33,7 +33,7 @@ let calculateScore = (userSelection , computerSelection) => {
         }
 
         if(userSelection == "scissors"){
-            if(compScore == "paper"){
+            if(computerSelection == "paper"){
                 userScore++;
             }else {
                 compScore++;
