@@ -21,7 +21,6 @@ let calculateScore = (userSelection , computerSelection) => {
             }else {
                 compScore++;
             }
-      
         }
 
         if(userSelection == "paper"){
